@@ -15,6 +15,6 @@ packages:
 - name: go-task/task@v3.55.0
 - name: evilmartians/lefthook@v2.3.3
 - name: oven-sh/bun@bun-v1.5.0
-- name: jdx/jactionlint@v2.7.2
+- name: jdx/arbitre@v3.0.0
 - name: editorconfig-checker/editorconfig-checker@v4.1.0
 - name: owenlamont/ryl@v0.31.0
